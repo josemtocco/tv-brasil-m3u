@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-15T08:49:40Z",
+  "generated_at_utc": "2026-12-16T05:08:26Z",
   "sources": [
     {
       "source": "IPTV-ORG Brasil",
-      "downloaded": 406,
+      "downloaded": 409,
       "error": null
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "source": "Apsattv MovieArk Brasil",
-      "downloaded": 168,
+      "downloaded": 170,
       "error": null
     },
     {
@@ -77,8 +77,8 @@
       "error": null
     }
   ],
-  "channels_before_deduplication": 993,
-  "channels_output": 993,
-  "streams_checked": 1282,
-  "streams_online": 993
+  "channels_before_deduplication": 1006,
+  "channels_output": 1006,
+  "streams_checked": 1288,
+  "streams_online": 1006
 }
