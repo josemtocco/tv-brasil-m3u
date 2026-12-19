@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-18T16:53:45Z",
+  "generated_at_utc": "2026-12-19T16:00:31Z",
   "sources": [
     {
       "source": "IPTV-ORG Brasil",
-      "downloaded": 415,
+      "downloaded": 410,
       "error": null
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "source": "IPTV Novas",
-      "downloaded": 501,
+      "downloaded": 507,
       "error": null
     },
     {
@@ -77,8 +77,8 @@
       "error": null
     }
   ],
-  "channels_before_deduplication": 982,
-  "channels_output": 982,
-  "streams_checked": 1297,
-  "streams_online": 982
+  "channels_before_deduplication": 981,
+  "channels_output": 981,
+  "streams_checked": 1298,
+  "streams_online": 981
 }
