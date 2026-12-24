@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-23T18:02:03Z",
+  "generated_at_utc": "2026-12-24T17:52:47Z",
   "sources": [
     {
       "source": "IPTV-ORG Brasil",
-      "downloaded": 380,
+      "downloaded": 356,
       "error": null
     },
     {
       "source": "IPTV-com Brasil",
-      "downloaded": 21,
+      "downloaded": 20,
       "error": null
     },
     {
@@ -23,12 +23,12 @@
     },
     {
       "source": "IPTV-ORG Rio de Janeiro",
-      "downloaded": 7,
+      "downloaded": 5,
       "error": null
     },
     {
       "source": "IPTV-ORG Parana",
-      "downloaded": 3,
+      "downloaded": 1,
       "error": null
     },
     {
@@ -77,8 +77,8 @@
       "error": null
     }
   ],
-  "channels_before_deduplication": 989,
-  "channels_output": 989,
-  "streams_checked": 1270,
-  "streams_online": 989
+  "channels_before_deduplication": 994,
+  "channels_output": 994,
+  "streams_checked": 1253,
+  "streams_online": 994
 }
