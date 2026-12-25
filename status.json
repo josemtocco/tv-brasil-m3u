@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T17:52:47Z",
+  "generated_at_utc": "2026-12-25T17:54:27Z",
   "sources": [
     {
       "source": "IPTV-ORG Brasil",
@@ -8,7 +8,7 @@
     },
     {
       "source": "IPTV-com Brasil",
-      "downloaded": 20,
+      "downloaded": 16,
       "error": null
     },
     {
@@ -77,8 +77,8 @@
       "error": null
     }
   ],
-  "channels_before_deduplication": 994,
-  "channels_output": 994,
-  "streams_checked": 1253,
-  "streams_online": 994
+  "channels_before_deduplication": 990,
+  "channels_output": 990,
+  "streams_checked": 1250,
+  "streams_online": 990
 }
